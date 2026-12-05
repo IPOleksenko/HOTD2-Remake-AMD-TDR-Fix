@@ -1,0 +1,11 @@
+build/
+dist/
+.ci-deps/
+*.dll
+*.pdb
+*.log
+*.zip
+*.nupkg
+*.user
+.vs/
+.vscode/
